@@ -1,0 +1,24 @@
+# Visual Studio workspace and per-user configuration
+.vs/
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+
+# Generated files
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.obj
+*.pdb
+*.ilk
+*.ipch
+*.idb
+*.tlog
+
+# Executables built by the README commands
+/modernwar-cli
+/modernwar-cli.exe
+/core_tests
+/core_tests.exe
